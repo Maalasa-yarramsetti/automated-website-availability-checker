@@ -143,7 +143,3 @@ seperate by ","
 
 ---
 
-## Author
-
-**Hamed Nahvi**  
-GitHub: @Hamedius
